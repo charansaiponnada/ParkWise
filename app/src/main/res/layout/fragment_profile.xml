@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".fragment.ProfileFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/title_profile"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- User Details -->
+        <TextView style="@style/TextAppearance.AppCompat.Caption" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/username_label"/>
+        <TextView android:id="@+id/text_view_profile_username" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="20sp" android:layout_marginBottom="16dp" tools:text="testuser"/>
+
+        <TextView style="@style/TextAppearance.AppCompat.Caption" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/email_label"/>
+        <TextView android:id="@+id/text_view_profile_email" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="20sp" android:layout_marginBottom="24dp" tools:text="test@example.com"/>
+
+        <!-- SETTINGS SECTION -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Settings" android:textSize="20sp" android:textStyle="bold" android:layout_marginBottom="16dp"/>
+
+        <!-- Switch -->
+        <Switch
+            android:id="@+id/switch_notifications"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/enable_notifications"
+            android:textSize="16sp"
+            android:checked="true"
+            tools:ignore="UseSwitchCompatOrMaterialXml" />
+
+        <!-- Spinner -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/default_vehicle_type" android:layout_marginTop="16dp"/>
+        <Spinner
+            android:id="@+id/spinner_vehicle_type"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"/>
+
+        <!-- SeekBar -->
+        <TextView
+            android:id="@+id/label_search_radius"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/search_radius"
+            android:layout_marginTop="16dp"/>
+        <SeekBar
+            android:id="@+id/seekbar_radius"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="20"
+            android:progress="5"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- TextClock -->
+        <TextClock
+            android:id="@+id/text_clock"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:textSize="18sp"
+            android:format12Hour="hh:mm:ss a"
+            android:format24Hour="HH:mm:ss"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Linkify -->
+        <TextView
+            android:id="@+id/text_view_contact"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/contact_us"
+            android:gravity="center"
+            android:autoLink="email|phone"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Logout Button -->
+        <Button
+            android:id="@+id/button_logout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/logout"/>
+    </LinearLayout>
+</ScrollView>

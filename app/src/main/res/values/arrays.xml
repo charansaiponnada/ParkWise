@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="vehicle_types">
+        <item>Car (Sedan/Hatchback)</item>
+        <item>SUV</item>
+        <item>Motorcycle</item>
+        <item>Van</item>
+    </string-array>
+</resources>

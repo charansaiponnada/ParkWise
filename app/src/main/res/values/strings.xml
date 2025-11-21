@@ -1,0 +1,25 @@
+<resources>
+    <!-- Keep your existing app_name string -->
+    <string name="app_name">ParkWise</string>
+
+    <!-- Add these new strings for the registration screen -->
+    <string name="create_an_account">Create an Account</string>
+    <string name="username">Username</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="register">Register</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="login">Login</string>
+    <string name="title_home">Home</string>
+    <string name="title_my_bookings">My Bookings</string>
+    <string name="title_profile">Profile</string>
+    <string name="logout">Logout</string>
+    <string name="username_label">Username:</string>
+    <string name="email_label">Email:</string>
+    <string name="available_parking_slots">Available Parking Slots</string>
+    <string name="show_in_maps">Show in Maps</string>
+    <string name="enable_notifications">Enable Push Notifications</string>
+    <string name="search_radius">Search Radius (km)</string>
+    <string name="default_vehicle_type">Default Vehicle Type</string>
+    <string name="contact_us">For support, contact us at: support@parkwise.com or call 1800-PARKWISE</string>
+</resources>
